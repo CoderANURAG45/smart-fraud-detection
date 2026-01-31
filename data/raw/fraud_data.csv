@@ -1,0 +1,5 @@
+text,label
+"Your account has been suspended. Click here to verify.",phishing
+"Please find attached invoice for last month.",normal
+"Urgent payment required. Bank details changed.",invoice_fraud
+"CEO requesting gift cards urgently.",impersonation
